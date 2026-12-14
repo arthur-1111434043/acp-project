@@ -1,0 +1,641 @@
+{
+  "title": "ACP Photoshop 學科刷題題庫",
+  "subtitle": "Adobe Certified Professional - Visual Design Using Adobe Photoshop",
+  "source": "PS 習題複習_註解答案",
+  "categories": [
+    "專案規劃",
+    "準備影像尺寸",
+    "PS 基本操作功能",
+    "進階影像操作與處理"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "category": "專案規劃",
+      "type": "single",
+      "question": "將網路上的影像、文字或視訊，任意的下載、使用或公開播放，可能觸犯了什麼法？",
+      "options": {
+        "A": "刑法",
+        "B": "著作權法",
+        "C": "民事訴訟法",
+        "D": "兒童福利法"
+      },
+      "answer": ["B"],
+      "explanation": "未經授權任意下載、使用或公開播放他人創作之影像、文字或視訊，涉及侵害重製權與公開傳輸權，觸犯著作權法。"
+    },
+    {
+      "id": 2,
+      "category": "專案規劃",
+      "type": "single",
+      "question": "下列何者不屬於著作權的一部分？",
+      "options": {
+        "A": "參考書",
+        "B": "衍生著作",
+        "C": "合理使用",
+        "D": "以上皆是"
+      },
+      "answer": ["A"],
+      "explanation": "衍生著作與合理使用皆屬著作權法中的重要概念；參考書本身是出版品形式，並非著作權制度的組成概念。"
+    },
+    {
+      "id": 3,
+      "category": "專案規劃",
+      "type": "single",
+      "question": "下列哪一個是著作權的標誌？",
+      "options": {
+        "A": "圈圈 C (©)",
+        "B": "圈圈 R (®)",
+        "C": "TM (™)",
+        "D": "以上皆是"
+      },
+      "answer": ["D"],
+      "explanation": "依題庫標準答案為「以上皆是」（註：實務上 © 代表著作權 Copyright，® 為註冊商標，™ 為商標）。"
+    },
+    {
+      "id": 4,
+      "category": "專案規劃",
+      "type": "single",
+      "question": "設計專案最後的整合是由誰負責？",
+      "options": {
+        "A": "設計師",
+        "B": "設計團隊",
+        "C": "業主",
+        "D": "專案經理"
+      },
+      "answer": ["D"],
+      "explanation": "專案經理負責統籌進度、資源協調與專案最後的整合交付。"
+    },
+    {
+      "id": 5,
+      "category": "專案規劃",
+      "type": "single",
+      "question": "下列敘述何者正確？",
+      "options": {
+        "A": "設計團隊負責整個設計專案的成敗",
+        "B": "合理使用，指的是素材中的某個限定部分可以在未經授權的情況下進行特定用途的使用",
+        "C": "參考書目，是指被變更或修改的受著作權保護資料",
+        "D": "衍生著作，是指已被用於研究的資源"
+      },
+      "answer": ["B"],
+      "explanation": "合理使用（Fair Use）允許在符合特定用途與比例限制下，未經授權使用受著作權保護的素材；C 與 D 的定義對調了。"
+    },
+    {
+      "id": 6,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "若要將影像四周的版面向外擴張，應使用何種調整方式？",
+      "options": {
+        "A": "點擊：影像→影像尺寸",
+        "B": "點擊：影像→版面尺寸",
+        "C": "點擊：檢視→放大顯示",
+        "D": "點擊：圖層→新增填滿圖層"
+      },
+      "answer": ["B"],
+      "explanation": "「版面尺寸（Canvas Size）」可調整畫布四周空間大小，向外擴張時不會縮放原本的影像內容。"
+    },
+    {
+      "id": 7,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "可製作透明背景與動態圖片的格式為何？",
+      "options": {
+        "A": "PDF",
+        "B": "PSD",
+        "C": "GIF",
+        "D": "JPG"
+      },
+      "answer": ["C"],
+      "explanation": "GIF 支援索引色透明背景與多影格動態圖片（Animated GIF）。"
+    },
+    {
+      "id": 8,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "下列何者為 Photoshop 的原生格式？",
+      "options": {
+        "A": "TIFF",
+        "B": "RAW",
+        "C": "PSD",
+        "D": "PDF"
+      },
+      "answer": ["C"],
+      "explanation": "PSD（Photoshop Document）是 Photoshop 的原生檔案格式，可完整保留圖層、遮色片與效果。"
+    },
+    {
+      "id": 9,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "影像中的中繼資料會包含下列哪些資訊？",
+      "options": {
+        "A": "光圈",
+        "B": "著作權、所有權",
+        "C": "ISO 值",
+        "D": "以上皆是"
+      },
+      "answer": ["D"],
+      "explanation": "影像中繼資料（Metadata / EXIF / IPTC）可記錄相機拍攝參數（光圈、ISO）以及作者著作權、所有權等資訊。"
+    },
+    {
+      "id": 10,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "哪種格式的影像不適合用在網頁上？",
+      "options": {
+        "A": "PNG",
+        "B": "JPG",
+        "C": "PSD",
+        "D": "GIF"
+      },
+      "answer": ["C"],
+      "explanation": "PSD 檔案體積大且瀏覽器無法直接預覽顯示，不適合直接用於網頁；網頁常用 PNG、JPG、GIF、WebP。"
+    },
+    {
+      "id": 11,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "在中文字體中的黑體，其特徵為何？",
+      "options": {
+        "A": "早期活版印刷時代流傳下來的字體",
+        "B": "橫筆右邊會留下一個實心的三角形",
+        "C": "直筆跟橫筆的粗細都相同",
+        "D": "以上皆是"
+      },
+      "answer": ["C"],
+      "explanation": "黑體屬於無襯線字體，直筆與橫筆粗細一致、無裝飾性襯線；A 與 B 描述的是明體（宋體）特徵。"
+    },
+    {
+      "id": 12,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "下列何者不屬於英文字體的分類？",
+      "options": {
+        "A": "襯線字",
+        "B": "非襯線字",
+        "C": "書寫體",
+        "D": "黑體"
+      },
+      "answer": ["D"],
+      "explanation": "黑體屬於中文字體分類；英文字體主要分為襯線字（Serif）、非襯線字（Sans-serif）、書寫體（Script）等。"
+    },
+    {
+      "id": 13,
+      "category": "準備影像尺寸",
+      "type": "multiple",
+      "question": "在字元工作面板中可以調整字體的那些屬性？（複選）",
+      "options": {
+        "A": "字體大小",
+        "B": "對齊文字",
+        "C": "字體種類",
+        "D": "字元寬度與高度"
+      },
+      "answer": ["A", "C", "D"],
+      "explanation": "字元面板可設定字體種類、字體大小、垂直/水平縮放（寬度與高度）等；「對齊文字」則是在段落面板調整。"
+    },
+    {
+      "id": 14,
+      "category": "準備影像尺寸",
+      "type": "single",
+      "question": "在影像在實際輸出時，通常會用那些色彩模式做輸出？",
+      "options": {
+        "A": "RGB",
+        "B": "CMYK",
+        "C": "Lab",
+        "D": "HSB"
+      },
+      "answer": ["B"],
+      "explanation": "印刷與實體輸出使用 CMYK（青、洋紅、黃、黑）減色法色彩模式；螢幕顯示則使用 RGB。"
+    },
+    {
+      "id": 15,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "若要開啟某一個工作面板，要在哪個功能表開啟？",
+      "options": {
+        "A": "影像",
+        "B": "圖層",
+        "C": "編輯",
+        "D": "視窗"
+      },
+      "answer": ["D"],
+      "explanation": "所有工作面板（如圖層、字元、筆刷、步驟紀錄等）都可從頂部功能表的「視窗（Window）」開啟或關閉。"
+    },
+    {
+      "id": 16,
+      "category": "PS 基本操作功能",
+      "type": "multiple",
+      "question": "在影像文件的狀態中，可以知道哪些資訊？（複選）",
+      "options": {
+        "A": "影像大小",
+        "B": "色彩模式",
+        "C": "ISO 值",
+        "D": "解析度"
+      },
+      "answer": ["A", "B", "D"],
+      "explanation": "影像文件的狀態列與「影像尺寸」資訊可顯示文件大小、色彩模式與解析度；ISO 值屬於拍攝中繼資料（檔案資訊）。"
+    },
+    {
+      "id": 17,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "若要在影像中新增圖層，可使用下列何種方式？",
+      "options": {
+        "A": "點擊：圖層→新增→圖層",
+        "B": "點擊：圖層→複製圖層",
+        "C": "點擊：檔案→開啟為…",
+        "D": "以上皆是"
+      },
+      "answer": ["A"],
+      "explanation": "「圖層→新增→圖層」可建立新的空白圖層（快捷鍵 Ctrl+Shift+N / Cmd+Shift+N）。"
+    },
+    {
+      "id": 18,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "關於 PS，下列敘述何者正確？",
+      "options": {
+        "A": "在圖層遮色片中的色彩模式只有 RGB",
+        "B": "圖層與圖層之間無法群組",
+        "C": "圖層樣式可以從樣式工作面板進行設定",
+        "D": "以上皆是"
+      },
+      "answer": ["C"],
+      "explanation": "圖層遮色片只有黑白與灰階；圖層之間可以建立群組（Ctrl+G）；圖層樣式可從「樣式」工作面板快速套用或設定。"
+    },
+    {
+      "id": 19,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "關於 PS 中的圖層遮色片，下列敘述何者錯誤？",
+      "options": {
+        "A": "圖層遮色片中的黑色會將圖層隱藏",
+        "B": "圖層遮色片的調整是破壞性的調整",
+        "C": "圖層遮色片的調整是非破壞性的調整",
+        "D": "圖層遮色片的色彩模式只有黑白與灰階"
+      },
+      "answer": ["B"],
+      "explanation": "圖層遮色片是典型的「非破壞性」調整，黑色隱藏、白色顯示、灰色半透明，隨時可還原修改。"
+    },
+    {
+      "id": 20,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "下列何者不可將影像文件輸入至 PS 中進行編輯？",
+      "options": {
+        "A": "開啟舊檔",
+        "B": "置入",
+        "C": "轉存",
+        "D": "以上皆非"
+      },
+      "answer": ["C"],
+      "explanation": "「轉存（Export）」是將檔案輸出成其他格式，而非將影像輸入至 Photoshop 編輯。"
+    },
+    {
+      "id": 21,
+      "category": "PS 基本操作功能",
+      "type": "multiple",
+      "question": "使用者可以用那些方式在 PS 中進行檔案的管理與檢視？（複選）",
+      "options": {
+        "A": "MiniBridge",
+        "B": "檔案總管",
+        "C": "Kuler",
+        "D": "AdobeBridge"
+      },
+      "answer": ["A", "D"],
+      "explanation": "Adobe Bridge 與 Mini Bridge 是 Adobe 提供的檔案管理與檢視工具；Kuler（Adobe Color）則是配色工具。"
+    },
+    {
+      "id": 22,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "下列何者為破壞性的調整方式？",
+      "options": {
+        "A": "圖層遮色片",
+        "B": "智慧型物件",
+        "C": "色階",
+        "D": "調整圖層"
+      },
+      "answer": ["C"],
+      "explanation": "直接從「影像→調整→色階」套用會直接永久改變圖層像素，屬於破壞性調整；其餘三項皆為非破壞性。"
+    },
+    {
+      "id": 23,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "在 PS 中，預設步驟紀錄的次數是多少？",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "50",
+        "D": "100"
+      },
+      "answer": ["C"],
+      "explanation": "較新版本 Photoshop 的預設步驟紀錄狀態次數為 50 次（可至「偏好設定→效能」調整）。"
+    },
+    {
+      "id": 24,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "關於色彩模式，下列敘述何者正確？",
+      "options": {
+        "A": "RGB 代表的是 Red、Green、Black 三種顏色",
+        "B": "CMYK 代表的是 Cyan、Magenta、Yellow、Black 四種顏色",
+        "C": "HSB 代表的是 Hue、Saturation、Blue",
+        "D": "以上皆是"
+      },
+      "answer": ["B"],
+      "explanation": "RGB 的 B 是 Blue（藍）；HSB 的 B 是 Brightness（亮度）；CMYK 為 Cyan（青）、Magenta（洋紅）、Yellow（黃）、Black（黑）。"
+    },
+    {
+      "id": 25,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "下列何者非 PS 中自動調整色彩的功能？",
+      "options": {
+        "A": "自動對比",
+        "B": "自動亮度",
+        "C": "自動色彩",
+        "D": "自動色調"
+      },
+      "answer": ["B"],
+      "explanation": "「影像」功能表下有「自動色調」、「自動對比」、「自動色彩」，並沒有「自動亮度」。"
+    },
+    {
+      "id": 26,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "下列哪個選取工具是利用色彩範圍進行選取？",
+      "options": {
+        "A": "多邊形套索",
+        "B": "磁性套索",
+        "C": "魔術棒",
+        "D": "內容感知"
+      },
+      "answer": ["C"],
+      "explanation": "魔術棒工具會依據點擊位置的像素色彩與容許度範圍，選取相近顏色的區域。"
+    },
+    {
+      "id": 27,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "若要調整選取範圍的大小，要使用何種方式進行調整？",
+      "options": {
+        "A": "點擊編輯→任意變形",
+        "B": "點擊選取→變型選取範圍",
+        "C": "點擊編輯→變形",
+        "D": "以上皆是"
+      },
+      "answer": ["B"],
+      "explanation": "僅調整選取框本身的大小與形狀（不變動內部像素），應使用「選取→變形選取範圍」。"
+    },
+    {
+      "id": 28,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "要將選取範圍進行增加，可以利用何種方式？",
+      "options": {
+        "A": "點擊 XXX，進行選取",
+        "B": "按住 Shift，進行選取",
+        "C": "以上皆非",
+        "D": "以上皆是"
+      },
+      "answer": ["B"],
+      "explanation": "使用選取工具時，按住 Shift 鍵可「增加至選取範圍」；按住 Alt 鍵則是「從選取範圍中減去」。"
+    },
+    {
+      "id": 29,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "Photoshop 預設的指標單位為何？",
+      "options": {
+        "A": "公分",
+        "B": "像素",
+        "C": "公厘",
+        "D": "英吋"
+      },
+      "answer": ["A"],
+      "explanation": "依題庫標準答案為「公分」（中文版 Photoshop 預設尺標單位常為公分）。"
+    },
+    {
+      "id": 30,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "關於尺標及參考線，下列敘述何者正確？",
+      "options": {
+        "A": "參考線的顏色無法改變",
+        "B": "參考線建立尺標後，就無法再移動",
+        "C": "參考線可以從尺標中拖曳建立",
+        "D": "以上皆是"
+      },
+      "answer": ["C"],
+      "explanation": "開啟尺標（Ctrl+R）後，直接從上方或左側尺標拖曳即可建立參考線；參考線顏色可於偏好設定修改，未鎖定前也能移動。"
+    },
+    {
+      "id": 31,
+      "category": "PS 基本操作功能",
+      "type": "single",
+      "question": "若要對選取的物件進行變形，可以使用何種方式？",
+      "options": {
+        "A": "點擊編輯→變形",
+        "B": "點擊編輯→任意變形",
+        "C": "點擊選取→變形選取範圍",
+        "D": "以上皆非"
+      },
+      "answer": ["B"],
+      "explanation": "題庫註解標記答案為 B（點擊編輯→任意變形，快捷鍵 Ctrl+T）；註：「編輯→變形」可對物件執行特定單項變形，而「選取→變形選取範圍」僅改變選取框。"
+    },
+    {
+      "id": 32,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列哪種方式無法調整影像的亮度？",
+      "options": {
+        "A": "色階",
+        "B": "亮度對比",
+        "C": "色相",
+        "D": "曲線"
+      },
+      "answer": ["C"],
+      "explanation": "色相（Hue）調整的是顏色的種類（色調角度），無法直接調整影像亮度；色階、亮度/對比、曲線皆可調整亮度。"
+    },
+    {
+      "id": 33,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列敘述何者正確？",
+      "options": {
+        "A": "HSB 指的是色相、飽和度、亮度",
+        "B": "色相越高，顏色越鮮豔",
+        "C": "飽和度越高，顏色越淡",
+        "D": "以上皆是"
+      },
+      "answer": ["A"],
+      "explanation": "HSB 分別代表 Hue（色相）、Saturation（飽和度）、Brightness（亮度）。飽和度越高顏色越鮮豔。"
+    },
+    {
+      "id": 34,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "利用修復筆刷工具與仿製印章工具在修復時，必須先設置取樣點，設置取樣點時需要按住哪一個鍵盤按鍵？",
+      "options": {
+        "A": "Ctrl",
+        "B": "Alt",
+        "C": "Shift",
+        "D": "Ctrl+Alt"
+      },
+      "answer": ["B"],
+      "explanation": "使用修復筆刷或仿製印章工具時，需先按住 Alt 鍵（Mac 為 Option）點擊畫面定義取樣來源點。"
+    },
+    {
+      "id": 35,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "影像中出現紅眼現象時可以使用何種工具將紅眼消除？",
+      "options": {
+        "A": "修補工具",
+        "B": "修復筆刷",
+        "C": "紅眼工具",
+        "D": "仿製印章"
+      },
+      "answer": ["C"],
+      "explanation": "Photoshop 內建專屬的「紅眼工具（Red Eye Tool）」，點擊閃光燈造成的紅眼即可自動修正。"
+    },
+    {
+      "id": 36,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列敘述何者正確？",
+      "options": {
+        "A": "筆刷的相關屬性可以從筆刷工作面板進行設定",
+        "B": "筆刷的硬度越大，邊緣越模糊",
+        "C": "筆刷的硬度越小，邊緣越清楚",
+        "D": "以上皆是"
+      },
+      "answer": ["A"],
+      "explanation": "筆刷硬度越大，邊緣越銳利清楚；硬度越小，邊緣越柔焦模糊。"
+    },
+    {
+      "id": 37,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "若要將透明圖層填滿紅色，可以使用下列何種方式？",
+      "options": {
+        "A": "油漆桶工具",
+        "B": "點擊編輯→填滿",
+        "C": "以上皆是",
+        "D": "以上皆非"
+      },
+      "answer": ["C"],
+      "explanation": "將前景色設為紅色後使用油漆桶工具點擊，或使用「編輯→填滿」選擇顏色，皆可將透明圖層填滿紅色。"
+    },
+    {
+      "id": 38,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列何者無法調整字元的大小？",
+      "options": {
+        "A": "選項列",
+        "B": "段落面板",
+        "C": "字元面板",
+        "D": "以上皆是"
+      },
+      "answer": ["B"],
+      "explanation": "段落面板用於調整對齊方式、縮排、段距等段落屬性，無法調整字元大小。"
+    },
+    {
+      "id": 39,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列何者不是 Photoshop 中內建的文字工具？",
+      "options": {
+        "A": "段落文字工具",
+        "B": "水平文字工具",
+        "C": "垂直文字工具",
+        "D": "以上皆非"
+      },
+      "answer": ["A"],
+      "explanation": "Photoshop 的文字工具包含水平文字、垂直文字、水平文字遮色片、垂直文字遮色片，並沒有獨立的「段落文字工具」（段落文字是用水平/垂直文字工具拖曳框選建立）。"
+    },
+    {
+      "id": 40,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列何種濾鏡可以製作柔焦的效果？",
+      "options": {
+        "A": "動態模糊",
+        "B": "高斯模糊",
+        "C": "放射狀模糊",
+        "D": "濾鏡收藏館"
+      },
+      "answer": ["B"],
+      "explanation": "「高斯模糊（Gaussian Blur）」可對影像進行均勻柔化，常用於製作柔焦或景深背景效果。"
+    },
+    {
+      "id": 41,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "下列何種濾鏡可以製作旋轉相機的模糊效果？",
+      "options": {
+        "A": "高斯模糊",
+        "B": "動態模糊",
+        "C": "濾鏡收藏館",
+        "D": "放射狀模糊"
+      },
+      "answer": ["D"],
+      "explanation": "「放射狀模糊（Radial Blur）」提供「旋轉」與「縮放」兩種模糊方法，可製作旋轉相機的動態模糊效果。"
+    },
+    {
+      "id": 42,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "若要將影像文件的色彩從 RGB 轉換為 CMYK，要用何種方式轉換？",
+      "options": {
+        "A": "點擊檢視→校樣設定→使用中的 CMYK",
+        "B": "點擊檢視→校樣色彩",
+        "C": "點擊影像→模式→CMYK 色彩",
+        "D": "點擊編輯→顏色設定"
+      },
+      "answer": ["C"],
+      "explanation": "要實際轉換文件色彩模式，應使用「影像→模式→CMYK 色彩」；「檢視→校樣設定」僅為螢幕預覽模擬，不會真正轉換檔案色彩模式。"
+    },
+    {
+      "id": 43,
+      "category": "進階影像操作與處理",
+      "type": "single",
+      "question": "若要更改影像解析度，要如何更改？",
+      "options": {
+        "A": "點擊影像→影像尺寸",
+        "B": "點擊影像→版面尺寸",
+        "C": "點擊編輯→任意變形",
+        "D": "點擊檢視→像素外觀比例"
+      },
+      "answer": ["A"],
+      "explanation": "在「影像→影像尺寸（Image Size）」對話框中可以調整影像的寬高像素尺寸與解析度（ppi）。"
+    }
+  ],
+  "shortAnswers": [
+    {
+      "id": "sa-1",
+      "category": "準備影像尺寸",
+      "question": "解析度單位「ppi」的英文為何？並解釋。",
+      "answer": "Pixels Per Inch，每英吋像素數量。"
+    },
+    {
+      "id": "sa-2",
+      "category": "準備影像尺寸",
+      "question": "請舉出三項常見的設計原理。",
+      "answer": "對比、對齊、重複、調和、相似（任舉三項即可）。"
+    },
+    {
+      "id": "sa-3",
+      "category": "PS 基本操作功能",
+      "question": "若要調整步驟紀錄的預設次數，要如何調整？請簡述。",
+      "answer": "偏好設定 → 效能 → 步驟紀錄狀態。"
+    },
+    {
+      "id": "sa-4",
+      "category": "PS 基本操作功能",
+      "question": "請舉出所有在 Photoshop 中可以使用的變形指令。",
+      "answer": "縮放、旋轉、傾斜、透視、扭曲、彎曲。"
+    }
+  ]
+}
